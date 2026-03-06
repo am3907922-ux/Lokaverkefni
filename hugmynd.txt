@@ -1,0 +1,4 @@
+Hugmyndin mín er að búa til ofurhetju vefkerfi. Ég ætla að nota bæði DC og Marvel, 
+þar er ég með 10 hetjur úr bæði Dc og Marvel, þar verða bestu flottustu hetjurnar og þú getur 
+ýtt á hverja hetju og kemur upp heil síða bara um sá hetju sem að þú valdir. 
+Þar keur upp meira um hetjuna eins og nafn, mynd, ofurkrafta, kannski aldur og sögu um hvernig hún breytist í hetjuna sem hún er.

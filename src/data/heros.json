@@ -1,0 +1,92 @@
+[
+  {
+    "id": "Superman",
+    "name": "Clark Kent",
+    "age": "30",
+    "description": "Alien from Krypton. Works as a journalist in Metropolis. Protects Earth with powerful abilities.",
+    "powers": "Super strength, flight, heat vision, x-ray vision, invulnerability",
+    "image": "/images/superman.jpg",
+    "universe": "DC"
+  },
+  {
+    "id": "Batman",
+    "name": "Bruce Wayne",
+    "age": "35",
+    "description": "Billionaire from Gotham City. Uses intelligence, technology, and martial arts to fight crime.",
+    "powers": "Master detective, martial arts, advanced technology, high intelligence",
+    "image": "/images/batman.jpg",
+    "universe": "DC"
+  },
+  {
+    "id": "Spiderman",
+    "name": "Peter Parker",
+    "age": "18",
+    "description": "Teenager from New York. Gains spider-like abilities after a radioactive spider bite.",
+    "powers": "Wall climbing, spider sense, super agility, web shooting",
+    "image": "/images/spiderman.jpg",
+    "universe": "Marvel"
+  },
+  {
+    "id": "Ironman",
+    "name": "Tony Stark",
+    "age": "40",
+    "description": "Genius inventor and billionaire. Builds a powerful armored suit to fight threats.",
+    "powers": "Powered armor suit, flight, advanced weapons, high intelligence",
+    "image": "/images/ironman.jpg",
+    "universe": "Marvel"
+  },
+  {
+    "id": "CaptainAmerica",
+    "name": "Steve Rogers",
+    "age": "100",
+    "description": "World War II soldier enhanced by the super soldier serum. Leader and symbol of justice.",
+    "powers": "Enhanced strength, speed, endurance, expert combat skills, vibranium shield",
+    "image": "/images/captainamerica.jpg",
+    "universe": "Marvel"
+  },
+  {
+    "id": "Hulk",
+    "name": "Bruce Banner",
+    "age": "45",
+    "description": "Scientist exposed to gamma radiation. Transforms into a powerful green giant when angry.",
+    "powers": "Unlimited strength, regeneration, durability",
+    "image": "/images/hulk.jpg",
+    "universe": "Marvel"
+  },
+  {
+    "id": "Thor",
+    "name": "Thor Odinson",
+    "age": "1500",
+    "description": "God of Thunder from Asgard. Protects the realms with his hammer Mjolnir.",
+    "powers": "Lightning control, super strength, flight with hammer, immortality",
+    "image": "/images/thor.jpg",
+    "universe": "Marvel"
+  },
+  {
+    "id": "Nightwing",
+    "name": "Dick Grayson",
+    "age": "28",
+    "description": "Former Robin. Becomes Nightwing and protects the city of Blüdhaven.",
+    "powers": "Acrobatics, martial arts, escrima sticks, detective skills",
+    "image": "/images/nightwing.jpg",
+    "universe": "DC"
+  },
+  {
+    "id": "Flash",
+    "name": "Barry Allen",
+    "age": "29",
+    "description": "Forensic scientist who gains super speed after a lab accident.",
+    "powers": "Super speed, time travel, fast healing, speed force abilities",
+    "image": "/images/flash.jpg",
+    "universe": "DC"
+  },
+  {
+    "id": "Aquaman",
+    "name": "Arthur Curry",
+    "age": "35",
+    "description": "King of Atlantis. Half human and half Atlantean. Protects the oceans.",
+    "powers": "Underwater breathing, super strength, control of sea life, swimming at extreme speed",
+    "image": "/images/aquaman.jpg",
+    "universe": "DC"
+  }
+]
